@@ -1,0 +1,1 @@
+# Techie Amigos Website\nA modern Apple-style homepage built with React and Tailwind CSS.
