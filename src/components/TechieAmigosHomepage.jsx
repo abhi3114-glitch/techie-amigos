@@ -248,7 +248,7 @@ export default function TechieAmigosHomepage() {
             {/* Left Text */}
             <div className="w-full lg:w-1/2 space-y-8">
               <div className="inline-block px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-medium">
-                ✨ Welcome to the Future of Technology
+                  Welcome to the Future of Technology
               </div>
               
               <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-tight">
@@ -288,7 +288,7 @@ export default function TechieAmigosHomepage() {
                 </div>
                 <div>
                   <div className="text-3xl font-bold text-white">3</div>
-                  <div className="text-sm text-gray-400 mt-1">Continents</div>
+                  <div className="text-sm text-gray-400 mt-1">Countries</div>
                 </div>
                 <div>
                   <div className="text-3xl font-bold text-white">100%</div>
